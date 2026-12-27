@@ -8,7 +8,8 @@
 * `src/programs/SimulateBattleImpl.java` — симуляция пошагового боя между армиями.
 * `src/programs/SuitableForAttackUnitsFinderImpl.java` — определение доступных для атаки целей.
 * `src/programs/UnitTargetPathFinderImpl.java` — поиск кратчайшего пути на игровом поле с препятствиями.
-* `out/artifacts/heroes_student_task_jar/heroes_student_task.jar` — собранный JAR-артефакт с реализацией интерфейсов.
+* `test/programs/AlgorithmsTest.java` — модульные и нагрузочные тесты.
+* `heroes_student_task.jar` — собранный JAR-артефакт с реализацией интерфейсов.
 
 ---
 
