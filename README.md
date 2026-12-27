@@ -80,13 +80,12 @@
 
 ## Инструкция по сборке и запуску
 
-## Инструкция по сборке и запуску
-
-1. Возьмите готовый файл `heroes_student_task.jar` из корня репозитория (или пересоберите его командой `javac` / `jar` из `src/programs/*.java` с подключённой библиотекой `libs/heroes_task_lib-1.0-SNAPSHOT.jar` на JDK 17+).
+1. Возьмите готовый файл `heroes_student_task.jar` из корня репозитория (или пересоберите его командой `javac` / `jar` из `src/programs/*.java` с подключённой библиотекой `libs/heroes_task_lib-1.0-SNAPSHOT.jar` на JDK 21+).
 2. Поместите `heroes_student_task.jar` в директорию `jars/` распакованной игры **Heroes Battle**, предварительно удалив оттуда исходный `obf.jar`.
-3. Запустите клиент игры (требуется Java 20+):
+3. Запустите клиент игры (требуется Java 21+):
    ```bash
    java -jar "Heroes Battle-1.0.0.jar"
    ```
+
 
    
