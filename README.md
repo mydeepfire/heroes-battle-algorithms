@@ -80,11 +80,13 @@
 
 ## Инструкция по сборке и запуску
 
-1. Откройте проект в **IntelliJ IDEA** (JDK 17+).
-2. Соберите JAR-артефакт через `Build -> Build Artifacts... -> heroes_student_task:jar -> Build`.
-3. Скопируйте собранный файл `out/artifacts/heroes_student_task_jar/heroes_student_task.jar` в папку `jars/` распакованной игры **Heroes Battle**, предварительно удалив оттуда стандартный `obf.jar`.
-4. Запустите игру командой:
+## Инструкция по сборке и запуску
+
+1. Возьмите готовый файл `heroes_student_task.jar` из корня репозитория (или пересоберите его командой `javac` / `jar` из `src/programs/*.java` с подключённой библиотекой `libs/heroes_task_lib-1.0-SNAPSHOT.jar` на JDK 17+).
+2. Поместите `heroes_student_task.jar` в директорию `jars/` распакованной игры **Heroes Battle**, предварительно удалив оттуда исходный `obf.jar`.
+3. Запустите клиент игры (требуется Java 20+):
    ```bash
    java -jar "Heroes Battle-1.0.0.jar"
    ```
+
    
